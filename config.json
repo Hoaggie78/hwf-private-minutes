@@ -1,0 +1,16 @@
+{
+  "organisation": "",
+  "meeting_name": "",
+  "template": "board-meeting",
+  "inbox": "inbox",
+  "out": "minutes-out",
+  "whisper_bin": "whisper-cli",
+  "whisper_model": "~/ggml-large-v3-turbo-q5_0.bin",
+  "language": "en",
+  "llm_base": "http://127.0.0.1:1234/v1",
+  "model": "google/gemma-4-26b-a4b",
+  "chunk_words": 3500,
+  "retention_days": 30,
+  "reasoning_effort": "none",
+  "timeout": 1800
+}

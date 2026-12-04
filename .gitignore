@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+*.pyc
+inbox/
+minutes-out/
+state.json
+config.local.json
